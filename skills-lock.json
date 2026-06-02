@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "skills": {
+    "agile-coordinator": {
+      "source": "jwynia/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/tech/development/workflow/agile-coordinator/SKILL.md",
+      "computedHash": "18e62eb161346455ec3023ca8315d57bb96bafba0e1e17d8eaeb3f5cf3824cbf"
+    },
+    "axum": {
+      "source": "claude-dev-suite/claude-dev-suite",
+      "sourceType": "github",
+      "skillPath": "skills/backend-frameworks/axum/SKILL.md",
+      "computedHash": "e95e05c36ed7f38cd9bc890299b57991b218bd24887c7bb5915e0eb3cb19a5fb"
+    },
+    "clean-architecture": {
+      "source": "wondelai/skills",
+      "sourceType": "github",
+      "skillPath": "clean-architecture/SKILL.md",
+      "computedHash": "49b99ed12200c0717eb14d8ff9da9cc1a577ac2fe488a4f4e55047cf35767be5"
+    },
+    "domain-driven-design": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "skillPath": "skills/domain-driven-design/SKILL.md",
+      "computedHash": "ceefaaaa48d99c70fd913367dcf0fe52ca995a038dfe559df2d8b78bc5a7d8e0"
+    },
+    "leptos-guide": {
+      "source": "daiki48/dotfiles",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/leptos-guide/SKILL.md",
+      "computedHash": "5edbacbc5cb7b81643f1c006d0baecdb606d6931d9f5d691417b20c4cd8c3024"
+    },
+    "rust-fullstack": {
+      "source": "daiki48/dotfiles",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/rust-fullstack/SKILL.md",
+      "computedHash": "2d46cf9afbf3ab9f48e88f97999927eff4c0ca840524fc999bcde8db5fdce280"
+    }
+  }
+}

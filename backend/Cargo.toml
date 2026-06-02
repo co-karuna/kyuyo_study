@@ -1,0 +1,45 @@
+[package]
+name = "backend"
+version = "0.1.0"
+edition = "2021"
+default-run = "backend"
+
+[dependencies]
+axum = "0.7"
+axum-extra = { version = "0.9", features = ["cookie"] }
+tokio = { version = "1", features = ["full"] }
+sqlx = { version = "0.8", features = ["runtime-tokio", "tls-rustls", "postgres", "uuid", "chrono", "migrate"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tower = { version = "0.5", features = ["util"] }
+tower-http = { version = "0.5", features = ["cors", "trace"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+dotenvy = "0.15"
+utoipa = { version = "5", features = ["axum_extras", "uuid"] }
+jsonwebtoken = "9"
+argon2 = "0.5"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+sha2 = "0.10"
+hex = "0.4"
+time = "0.3"
+oauth2 = "4"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json"] }
+bb8 = "0.8"
+bb8-redis = "0.17"
+redis = { version = "0.27", features = ["tls-rustls", "tokio-rustls-comp"] }
+rand = "0.8"
+clap = { version = "4", features = ["derive"] }
+
+[[bin]]
+name = "seed"
+path = "src/bin/seed.rs"
+
+[[bin]]
+name = "batch"
+path = "src/bin/batch.rs"
+
+[dev-dependencies]
+http-body-util = "0.1"
+tokio = { version = "1", features = ["full", "test-util"] }

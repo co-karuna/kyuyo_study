@@ -1,0 +1,12 @@
+[serve]
+addresses = ["127.0.0.1"]
+port = 8080
+ws_protocol = "ws"
+
+[watch]
+ignore = ["../src-tauri"]
+
+[[hooks]]
+stage = "pre_build"
+command = "npx"
+command_arguments = ["@tailwindcss/cli", "-i", "input.css", "-o", "output.css"]
